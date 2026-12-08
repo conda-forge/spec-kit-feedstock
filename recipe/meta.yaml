@@ -1,5 +1,5 @@
 {% set name = "spec-kit" %}
-{% set version = "1.4.8" %}
+{% set version = "1.4.9" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/github/spec-kit/archive/v{{ version }}.tar.gz
-  sha256: 178924b275c6f21be3d18c7cee3cdaaa2b1ebd2b8a28ec248e1fa8bfb875e73f
+  sha256: 065a5413bba9fa0ec5e2c9d045c4d00e1f12cfc080dbe139479fdcea31757bd7
 
 build:
   entry_points:
