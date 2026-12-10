@@ -4,7 +4,6 @@ schema_version: 1
 context:
   name: spec-kit
   version: "1.4.9"
-  python_min: "3.11"
 
 package:
   name: ${{ name|lower }}
